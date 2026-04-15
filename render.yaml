@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: road-condition-detector
+    runtime: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PYTHON_PATH
+        value: /usr/bin/python3
+      - key: MONGODB_URI
+        sync: false
